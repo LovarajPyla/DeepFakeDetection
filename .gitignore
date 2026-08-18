@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+df_env/
+venv/
+.venv/
+env/
+
+# Datasets
+data/
+*.zip
+
+# Trained models / checkpoints
+weights/
+*.keras
+*.h5
+*.weights.h5
+
+# Generated results
+results/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
